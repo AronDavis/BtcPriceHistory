@@ -8,11 +8,11 @@ Automated 1-minute OHLCV data for **BTCUSD** pulled from Binance.US, updated nig
 
 | Field             | Value                              |
 |-------------------|------------------------------------|
-| Time              | 2026-12-03 23:58:01 UTC                   |
+| Time              | 2026-12-04 13:18:49 UTC                   |
 | Status            | success                         |
-| New candles       | 1,658                    |
-| Total candles     | 2,945,897                  |
-| Pull range        | 2026-12-02 20:21:00 → 2026-12-03 23:58:01    |
+| New candles       | 800                    |
+| Total candles     | 2,946,697                  |
+| Pull range        | 2026-12-03 23:59:00 → 2026-12-04 13:18:49    |
 
 ## Data Files
 
